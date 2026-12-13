@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App — README</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: #1f2937;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e0e7ef 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid #d1d5db;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #1e40af;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #6b7280;
+        }
+
+        section {
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #1e3a8a;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: #374151;
+            margin: 20px 0 10px;
+        }
+
+        p {
+            color: #4b5563;
+            margin-bottom: 12px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            color: #4b5563;
+            margin-bottom: 8px;
+        }
+
+        code, pre {
+            background: #eff6ff;
+            color: #1e40af;
+            font-family: 'Consolas', 'Monaco', monospace;
+            border-radius: 6px;
+        }
+
+        code {
+            padding: 2px 8px;
+            font-size: 0.95rem;
+        }
+
+        pre {
+            padding: 16px;
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th {
+            background: #eff6ff;
+            font-weight: 600;
+            color: #1e40af;
+        }
+
+        td {
+            color: #4b5563;
+        }
+
+        .tip, .note, .warning {
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin: 16px 0;
+        }
+
+        .tip {
+            background: #ecfdf5;
+            border-left: 4px solid #10b981;
+            color: #065f46;
+        }
+
+        .note {
+            background: #eff6ff;
+            border-left: 4px solid #3b82f6;
+            color: #1e40af;
+        }
+
+        .warning {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+            color: #92400e;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 24px;
+            color: #6b7280;
+            font-size: 0.95rem;
+        }
+
+        .back-link:hover {
+            color: #2563eb;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #d1d5db;
+            color: #9ca3af;
+            font-size: 0.9rem;
+            margin-top: 48px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Weather App</a>
+
+        <header>
+            <h1>🌤️ Weather App</h1>
+            <p>A beautiful, responsive weather application for any city in the world</p>
+        </header>
+
+        <section>
+            <h2>🚀 Quick Start</h2>
+
+            <h3>1. Get Your API Key</h3>
+            <ol>
+                <li>Go to <strong><a href="https://openweathermap.org/" target="_blank">openweathermap.org</a></strong></li>
+                <li>Sign up for a free account</li>
+                <li>Copy your <strong>Default API Key</strong> from your dashboard</li>
+            </ol>
+            <div class="note">
+                ⏳ <strong>Important:</strong> New API keys can take <strong>10–15 minutes</strong> to activate. If you see "Invalid API key" at first — wait a bit and try again.
+            </div>
+
+            <h3>2. Configure the App</h3>
+            <p>Open <code>script.js</code> and update the first line:</p>
+<pre>const API_KEY = "your-api-key-here";</pre>
+
+            <h3>3. Run the App</h3>
+            <p>Open <code>index.html</code> in any modern web browser — that's it! No installation needed.</p>
+        </section>
+
+        <section>
+            <h2>✨ Features</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🔍 Global Search</td>
+                        <td>Search any city worldwide — use <code>City, CC</code> format</td>
+                    </tr>
+                    <tr>
+                        <td>🌡️ Current Weather</td>
+                        <td>Temperature, conditions, wind, humidity, sunrise/sunset</td>
+                    </tr>
+                    <tr>
+                        <td>⏰ Hourly Forecast</td>
+                        <td>8-hour temperature preview</td>
+                    </tr>
+                    <tr>
+                        <td>📅 5-Day Forecast</td>
+                        <td>Daily high/low temperatures</td>
+                    </tr>
+                    <tr>
+                        <td>📍 My Location</td>
+                        <td>One-click GPS weather detection</td>
+                    </tr>
+                    <tr>
+                        <td>🎨 Dynamic Backgrounds</td>
+                        <td>Auto-changes: sunny, cloudy, rainy, snowy, stormy, night</td>
+                    </tr>
+                    <tr>
+                        <td>🎬 Animations</td>
+                        <td>Rain, snow, clouds, lightning effects</td>
+                    </tr>
+                    <tr>
+                        <td>📱 Responsive</td>
+                        <td>Works on phone, tablet, and desktop</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>🌍 Search Examples</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Location</th>
+                        <th>Type in Search Box</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Solihull, UK</td>
+                        <td><code>Solihull</code> or <code>Solihull, GB</code></td>
+                    </tr>
+                    <tr>
+                        <td>Birmingham, UK</td>
+                        <td><code>Birmingham</code> or <code>Birmingham, GB</code></td>
+                    </tr>
+                    <tr>
+                        <td>London, UK</td>
+                        <td><code>London</code></td>
+                    </tr>
+                    <tr>
+                        <td>New York, USA</td>
+                        <td><code>New York, US</code></td>
+                    </tr>
+                    <tr>
+                        <td>Paris, France</td>
+                        <td><code>Paris, FR</code></td>
+                    </tr>
+                    <tr>
+                        <td>Tokyo, Japan</td>
+                        <td><code>Tokyo, JP</code></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="tip">
+                💡 <strong>Tip:</strong> If a city name exists in multiple countries, always add the 2-letter country code for best results.
+            </div>
+        </section>
+
+        <section>
+            <h2>📂 Project Structure</h2>
+<pre>weather-app/
+├── index.html      ← Page layout & styling
+├── script.js       ← API logic & weather data
+└── readme.html     ← This file!</pre>
+        </section>
+
+        <section>
+            <h2>🛠️ Technologies</h2>
+            <ul>
+                <li><strong>HTML5</strong> — page structure and content</li>
+                <li><strong>CSS3</strong> — responsive design, animations, backgrounds</li>
+                <li><strong>JavaScript (ES6)</strong> — API fetching, DOM updates, async/await</li>
+                <li><strong>OpenWeatherMap API</strong> — real-time weather data</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>⚠️ Common Issues & Fixes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Problem</th>
+                        <th>Solution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Invalid API key</td>
+                        <td>Wait 15 minutes after signup — keys take time to activate</td>
+                    </tr>
+                    <tr>
+                        <td>City not found</td>
+                        <td>Add country code: <code>Birmingham, GB</code></td>
+                    </tr>
+                    <tr>
+                        <td>Location button not working</td>
+                        <td>Requires <strong>HTTPS</strong> or <strong>localhost</strong> — won't work on file:// URLs</td>
+                    </tr>
+                    <tr>
+                        <td>Animations missing</td>
+                        <td>Check all HTML element IDs match script.js</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>🚀 Deployment</h2>
+            <h3>Local</h3>
+            <p>Simply open <code>index.html</code> in your browser — no server needed!</p>
+
+            <h3>Online (Free Options)</h3>
+            <ul>
+                <li><strong>Netlify</strong> — drag & drop your project folder</li>
+                <li><strong>Vercel</strong> — connect your GitHub repo for auto-deployments</li>
+                <li><strong>GitHub Pages</strong> — push files to a public repo and enable Pages</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>📝 What I Learned</h2>
+            <ul>
+                <li>How to fetch and display live data from REST APIs</li>
+                <li>Async JavaScript with <code>async / await</code> and error handling</li>
+                <li>Dynamic UI updates based on real-time data</li>
+                <li>Responsive web design principles</li>
+                <li>Working with the browser Geolocation API</li>
+                <li>Debugging API responses and user errors</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>📄 License & Credits</h2>
+            <p>Weather data provided by <strong><a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></strong>. Please refer to their terms of service for usage limits.</p>
+            <p>This project is for educational and portfolio purposes.</p>
+        </section>
+
+        <footer>
+            <p>Built with ❤️ — stay curious and keep coding!</p>
+        </footer>
+    </div>
+</body>
+</html>
